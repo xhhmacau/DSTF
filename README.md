@@ -1,5 +1,7 @@
 # DSTF-Bench: A Shift-Aware Benchmark for Time Series Forecasting in Non-Stationary Environments
 
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25409405.svg)](https://doi.org/10.5281/zenodo.25409405)
+
 This repository provides the official PyTorch implementation of **DSTF-Bench**, a shift-aware benchmark for evaluating time series forecasting models under non-stationary environments.
 
 DSTF-Bench is designed to diagnose not only whether forecasting performance changes under distribution shift, but also which type of shift is responsible. The benchmark follows a moment-centric taxonomy covering:
@@ -9,6 +11,10 @@ DSTF-Bench is designed to diagnose not only whether forecasting performance chan
 - **Inter-series dependency shifts**: changes in cross-variable covariance and dependency structure.
 
 The benchmark includes 15 public real-world datasets, unified offline and online evaluation protocols, representative forecasting backbones and online adaptation methods.
+
+## Software archive
+
+The [v1.0.0 release](https://github.com/xhhmacau/DSTF/releases/tag/v1.0.0) contains the code and documentation for the KDD 2027 paper. The archived version is available on Zenodo at [10.5281/zenodo.25409405](https://doi.org/10.5281/zenodo.25409405). See [Data](#data) for dataset downloads and file names.
 
 ## News
 
