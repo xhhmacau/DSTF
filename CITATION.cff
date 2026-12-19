@@ -1,0 +1,81 @@
+cff-version: 1.2.0
+message: Please cite the KDD 2027 paper below when using DSTF-Bench. For information about third-party components,
+  see THIRD_PARTY_NOTICES.md.
+title: 'DSTF-Bench: Software for evaluating time series forecasting under distribution shifts'
+type: software
+authors:
+- family-names: Xu
+  given-names: Haihua
+  affiliation: University of Macau
+  orcid: https://orcid.org/0009-0006-4112-7931
+- family-names: Zhao
+  given-names: Jianpeng
+  affiliation: University of Macau
+  orcid: https://orcid.org/0000-0001-9907-2028
+- family-names: Zhang
+  given-names: He
+  affiliation: Northeast Normal University
+  orcid: https://orcid.org/0009-0009-6506-1617
+- family-names: Luo
+  given-names: Haoyuan
+  affiliation: University of Macau
+  orcid: https://orcid.org/0009-0005-2254-5401
+- family-names: Peng
+  given-names: Ziyue
+  affiliation: University of Macau
+  orcid: https://orcid.org/0009-0000-3811-4570
+- family-names: Cheng
+  given-names: Qian
+  affiliation: University of Macau
+  orcid: https://orcid.org/0009-0009-1494-9499
+- family-names: Wang
+  given-names: Pengyang
+  affiliation: University of Macau
+  orcid: https://orcid.org/0000-0003-3961-5523
+repository-code: https://github.com/xhhmacau/DSTF
+version: 1.0.0
+license: MIT
+keywords:
+- time series forecasting
+- distribution shift
+- non-stationarity
+- benchmarking
+- online adaptation
+- PyTorch
+preferred-citation:
+  type: conference-paper
+  title: 'DSTF-Bench: A Shift-Aware Benchmark for Time Series Forecasting in Non-Stationary Environments'
+  authors:
+  - family-names: Xu
+    given-names: Haihua
+    affiliation: University of Macau
+    orcid: https://orcid.org/0009-0006-4112-7931
+  - family-names: Zhao
+    given-names: Jianpeng
+    affiliation: University of Macau
+    orcid: https://orcid.org/0000-0001-9907-2028
+  - family-names: Zhang
+    given-names: He
+    affiliation: Northeast Normal University
+    orcid: https://orcid.org/0009-0009-6506-1617
+  - family-names: Luo
+    given-names: Haoyuan
+    affiliation: University of Macau
+    orcid: https://orcid.org/0009-0005-2254-5401
+  - family-names: Peng
+    given-names: Ziyue
+    affiliation: University of Macau
+    orcid: https://orcid.org/0009-0000-3811-4570
+  - family-names: Cheng
+    given-names: Qian
+    affiliation: University of Macau
+    orcid: https://orcid.org/0009-0009-1494-9499
+  - family-names: Wang
+    given-names: Pengyang
+    affiliation: University of Macau
+    orcid: https://orcid.org/0000-0003-3961-5523
+  collection-title: Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1
+  year: 2027
+  doi: 10.1145/3862868.3871590
+  publisher:
+    name: Association for Computing Machinery

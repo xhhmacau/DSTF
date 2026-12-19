@@ -41,9 +41,19 @@ If multiple GPUs are exposed, `--gpu` indexes the visible devices. For example, 
 
 ## Data
 
-DSTF-Bench datasets are distributed separately through the [dataset repository](https://github.com/xhhmacau/Datasets).
+The [dataset repository](https://github.com/xhhmacau/Datasets) contains 14 CSV files and download instructions for the [Electricity dataset on Zenodo](https://doi.org/10.5281/zenodo.21016755). Download only the files needed for your experiment.
 
-Download the required files and place them under `./dataset/`. The default loader uses relative paths and expects dataset files to match the names configured in `settings.py`.
+The default paths in [settings.py](settings.py) are relative to `./dataset/`. Copy `electricity.csv` and the other files whose names are unchanged directly into that directory. For the following seven files, use the names and subdirectory shown below.
+
+| Path in the dataset repository | Local path in DSTF |
+| --- | --- |
+| `Airquality/Aoti.csv` | `dataset/BeijingAQ/Aotizhongxin_2015_2025_cleaned.csv` |
+| `Airquality/Daxing.csv` | `dataset/BeijingAQ/Daxing_2015_2025_cleaned.csv` |
+| `Airquality/Guanyuan.csv` | `dataset/BeijingAQ/Guanyuan_2015_2025_cleaned.csv` |
+| `Airquality/Tiantan.csv` | `dataset/BeijingAQ/Tiantan_2015_2025_cleaned.csv` |
+| `Airquality/Wanliu.csv` | `dataset/BeijingAQ/Wanliu_2015_2025_cleaned.csv` |
+| `Hydrology/mooloolaba_waves.csv` | `dataset/mooloolaba_waves_complete_records.csv` |
+| `PublicSafety/CHI_Crime.csv` | `dataset/CHI_Crime_Cleaned_Hourly.csv` |
 
 Example layout:
 

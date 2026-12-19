@@ -1,0 +1,58 @@
+{
+  "title": "DSTF-Bench: Software for evaluating time series forecasting under distribution shifts",
+  "upload_type": "software",
+  "description": "DSTF-Bench provides PyTorch implementations of offline and online time series forecasting experiments. The benchmark examines changes in mean, volatility, and dependencies between time series across 15 real-world datasets. The software archive contains forecasting models, data loaders, adaptation methods, experiment settings, and documentation. The data are distributed separately. Download instructions for all 15 datasets are at https://github.com/xhhmacau/Datasets. The Electricity file is available at https://doi.org/10.5281/zenodo.21016755. The MIT license covers the original DSTF-Bench code and documentation. Third-party components retain their own terms, as detailed in THIRD_PARTY_NOTICES.md and LICENSES/.",
+  "creators": [
+    {
+      "name": "Xu, Haihua",
+      "affiliation": "University of Macau",
+      "orcid": "0009-0006-4112-7931"
+    },
+    {
+      "name": "Zhao, Jianpeng",
+      "affiliation": "University of Macau",
+      "orcid": "0000-0001-9907-2028"
+    },
+    {
+      "name": "Zhang, He",
+      "affiliation": "Northeast Normal University",
+      "orcid": "0009-0009-6506-1617"
+    },
+    {
+      "name": "Luo, Haoyuan",
+      "affiliation": "University of Macau",
+      "orcid": "0009-0005-2254-5401"
+    },
+    {
+      "name": "Peng, Ziyue",
+      "affiliation": "University of Macau",
+      "orcid": "0009-0000-3811-4570"
+    },
+    {
+      "name": "Cheng, Qian",
+      "affiliation": "University of Macau",
+      "orcid": "0009-0009-1494-9499"
+    },
+    {
+      "name": "Wang, Pengyang",
+      "affiliation": "University of Macau",
+      "orcid": "0000-0003-3961-5523"
+    }
+  ],
+  "keywords": [
+    "time series forecasting",
+    "distribution shift",
+    "non-stationarity",
+    "benchmarking",
+    "online adaptation",
+    "PyTorch"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1145/3862868.3871590",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
